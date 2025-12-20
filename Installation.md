@@ -38,6 +38,10 @@ Click on 'Import' and load the package zip file previously downloaded. Then sele
 Close all these SMP/JSplitter windows and follow the instructions at the UI.
 
 ## Dependencies
+**Some statistics may require additional components**, but they are **optional**:
+- [Playback Statistics](https://www.foobar2000.org/components/view/foo_playcount): Component required to retrieve playback statistics.
+- [Enhanced Playback Statistics](https://www.foobar2000.org/components/view/foo_enhanced_playcount): Component required to retrieve playback statistics.
+
 **Additionally, some fonts are required on the system**: Font Awesome (v4.7.0+), Arial Unicode MS, Segoe UI and Tahoma.
 
 They can be found [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Fonts). Install them by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights).
